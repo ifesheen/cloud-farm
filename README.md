@@ -8,6 +8,6 @@ A calm pixel-art farming game on floating sky islands. Grow clouds, shape them i
 
 Plain HTML, canvas and vanilla JavaScript in one file. Works on desktop (keyboard) and phone (touch). English and Persian.
 
-Design, game design and UX by Feshi Shahrabi. Code written with Claude Code.
+Design, game design and UX by Feshi Shahrabi. Made with vibe coding.
 
 © 2026 Feshi Shahrabi · Feshi is here
